@@ -23,7 +23,7 @@ A book management system built with **MVC architecture**, featuring insertion, l
 ---
 
 ## 📊 GitHub Stats  
-![Mafe's GitHub stats](https://github-readme-stats.vercel.app/api?username=mariaferabelo&show_icons=true&theme=dracula)  
+![Mafe's GitHub stats](https://github-readme-stats.vercel.app/api?username=mariaferabelo&show_icons=true&theme=dracula) 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mariaferabelo&layout=compact&theme=dracula)  
 
 ---
