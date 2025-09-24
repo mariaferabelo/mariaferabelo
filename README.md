@@ -1,16 +1,36 @@
-👋 Olá, eu sou a Maria! 
-Sou estudante de engenharia da computação, tenho interesse em programação back-end e banco de dados.
-Atualmente, estou estudando programação orientada a objetos com Java.
+# Hi, I'm Maria!
 
-✨ Minhas linguagens:         
-   
-<div style="display: inline_block"><br>
-  <img align="center" alt="MF-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="MF-Java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-  <img align="center" alt="MF-C" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg">
+🎓 Computer Engineering student, passionate about technology.  
+💡 I enjoy exploring creative solutions to solve everyday challenges through programming.  
+🚀 Currently learning and building with **Java and Databases**.  
+📚 Always eager to expand my knowledge and improve my skills.  
+
+---
+
+## 🔧 Technologies & Tools  
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=fff)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=fff)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=fff)
+
+---
+
+## 📌 Featured Projects  
+
+🔹 [**My Book List**](https://github.com/mariaferabelo/my-book-list)  
+A book management system built with **MVC architecture**, featuring insertion, listing, and reading status tracking.  
 
 
-<!---
-mariaferabelo/mariaferabelo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+---
+
+## 📊 GitHub Stats  
+![Mafe's GitHub stats](https://github-readme-stats.vercel.app/api?username=mariaferabelo&show_icons=true&theme=dracula)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mariaferabelo&layout=compact&theme=dracula)  
+
+---
+
+## 🌐 Connect with me  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=fff)](www.linkedin.com/in/maria-fernanda-r-774059191)  
+
+---
+
+*“Learning never exhausts the mind.” — Leonardo da Vinci*
