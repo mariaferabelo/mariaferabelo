@@ -9,6 +9,8 @@
 
 ## 🔧 Technologies & Tools  
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=fff)
+![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=java&logoColor=fff)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=postgresql&logoColor=fff)
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=fff)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=fff)
 
@@ -17,8 +19,10 @@
 ## 📌 Featured Projects  
 
 🔹 [**My Book List**](https://github.com/mariaferabelo/my-book-list)  
-A book management system built with **MVC architecture**, featuring insertion, listing, and reading status tracking.  
+A book management system built with **MVC architecture**, featuring insertion, listing and reading status tracking.  
 
+🔹 [**Viagens por Cargo Público 2024**](https://github.com/mariaferabelo/viagens-por-cargo-publico-2024)  
+A data analysis project on public officials' trips in 2024, built with **Python and Pandas**, including data cleaning, visualization and insights extraction.  
 
 ---
 
