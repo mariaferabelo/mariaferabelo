@@ -1,13 +1,3 @@
-<div align="center">
-
-<a href="https://www.linkedin.com/in/maria-fernanda-r-774059191"><img src="https://img.shields.io/badge/LinkedIn-e6396f?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:mariafernandamrabelo@gmail.com"><img src="https://img.shields.io/badge/Email-e6396f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<!-- When the portfolio is online, uncomment and put the link here:
-<a href="https://YOUR-PORTFOLIO-LINK"><img src="https://img.shields.io/badge/Portfolio-e6396f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
--->
-
-</div>
-
 ## About me
 
 Hi! I'm Maria, a **Computer Engineering** student at UEMG working on **app and system development**.
@@ -17,6 +7,15 @@ I build Android and iOS apps with **React Native and Expo** that talk to hardwar
 - 💼 Junior Developer at **SGBras Tecnologia**
 - 🔬 Research Volunteer at **IFENCOMP** (Women's Inclusion in Computer Engineering)
 - 🌎 Advanced English · Cambridge B2 First
+
+
+<div align="start">
+  <a href="https://www.linkedin.com/in/maria-fernanda-r-774059191"><img src="https://img.shields.io/badge/LinkedIn-e6396f?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mariafernandamrabelo@gmail.com"><img src="https://img.shields.io/badge/Email-e6396f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />  </a>
+<!-- When the portfolio is online, uncomment and put the link here:
+<a href="https://YOUR-PORTFOLIO-LINK"><img src="https://img.shields.io/badge/Portfolio-e6396f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+-->
+<div>
 
 ## Skills
 
@@ -59,15 +58,6 @@ I build Android and iOS apps with **React Native and Expo** that talk to hardwar
 <img src="https://img.shields.io/badge/DBeaver-1a2029?style=for-the-badge&logo=dbeaver&logoColor=e6396f" alt="DBeaver" />
 <img src="https://img.shields.io/badge/Miro-1a2029?style=for-the-badge&logo=miro&logoColor=e6396f" alt="Miro" />
 <img src="https://img.shields.io/badge/Prettier-1a2029?style=for-the-badge&logo=prettier&logoColor=e6396f" alt="Prettier" />
-
-## GitHub stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mariaferabelo&show_icons=true&bg_color=0f1419&title_color=e6396f&text_color=f2f4f7&icon_color=e6396f&border_color=303743&border_radius=16" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariaferabelo&layout=compact&bg_color=0f1419&title_color=e6396f&text_color=f2f4f7&border_color=303743&border_radius=16" alt="Top languages" />
-</div>
-
-<br />
 
 <div align="center">
   <sub><i>“Learning never exhausts the mind.” — Leonardo da Vinci</i></sub>
